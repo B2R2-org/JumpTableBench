@@ -1,0 +1,108 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "sh4-gcc/coreutils-9.9-gcc-pie-os-sha384sum",
+  "arch": "sh4",
+  "compiler": "gcc",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x21b2",
+      "tableAddress": "0x21b8",
+      "jumpBase": "0x21b6",
+      "entrySize": 2,
+      "numEntries": 17,
+      "targets": [
+        "0x219e",
+        "0x21da",
+        "0x21e8",
+        "0x21fa",
+        "0x2208",
+        "0x220e",
+        "0x221e",
+        "0x2224",
+        "0x2280"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0xe9a6",
+      "tableAddress": "0xe9ac",
+      "jumpBase": "0xe9aa",
+      "entrySize": 2,
+      "numEntries": 11,
+      "targets": [
+        "0xe9c8",
+        "0xe9e0",
+        "0xea24",
+        "0xeb60",
+        "0xeb80",
+        "0xebb0",
+        "0xebe2",
+        "0xec02",
+        "0xec22"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0xedd8",
+      "tableAddress": "0xeddc",
+      "jumpBase": "0xeddc",
+      "entrySize": 2,
+      "numEntries": 36,
+      "targets": [
+        "0xecea",
+        "0xedaa",
+        "0xee24",
+        "0xee34",
+        "0xeebc",
+        "0xf0aa",
+        "0xf0ae",
+        "0xf0c4",
+        "0xf0c8",
+        "0xf0cc",
+        "0xf0de",
+        "0xf0e6"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0xee9c",
+      "tableAddress": "0xeea0",
+      "jumpBase": "0xeea0",
+      "entrySize": 2,
+      "numEntries": 3,
+      "targets": [
+        "0xedaa",
+        "0xf0d0",
+        "0xf0de"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0xfc68",
+      "tableAddress": "0xfc6c",
+      "jumpBase": "0xfc6c",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0xfc92",
+        "0xfca0",
+        "0xfcac",
+        "0xfcc2",
+        "0xfcdc",
+        "0xfcfa",
+        "0xfd1c",
+        "0xfd42",
+        "0xfd6c",
+        "0xfd9a"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

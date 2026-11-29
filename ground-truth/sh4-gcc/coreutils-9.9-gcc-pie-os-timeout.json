@@ -1,0 +1,104 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "sh4-gcc/coreutils-9.9-gcc-pie-os-timeout",
+  "arch": "sh4",
+  "compiler": "gcc",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x2538",
+      "tableAddress": "0x253c",
+      "jumpBase": "0x253c",
+      "entrySize": 2,
+      "numEntries": 12,
+      "targets": [
+        "0x2524",
+        "0x255c",
+        "0x2576",
+        "0x257c",
+        "0x259a"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x3f9e",
+      "tableAddress": "0x3fa4",
+      "jumpBase": "0x3fa2",
+      "entrySize": 2,
+      "numEntries": 11,
+      "targets": [
+        "0x3fc0",
+        "0x3fd8",
+        "0x401c",
+        "0x4158",
+        "0x4178",
+        "0x41a8",
+        "0x41da",
+        "0x41fa",
+        "0x421a"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x43d0",
+      "tableAddress": "0x43d4",
+      "jumpBase": "0x43d4",
+      "entrySize": 2,
+      "numEntries": 36,
+      "targets": [
+        "0x42e2",
+        "0x43a2",
+        "0x441c",
+        "0x442c",
+        "0x44b4",
+        "0x46a2",
+        "0x46a6",
+        "0x46bc",
+        "0x46c0",
+        "0x46c4",
+        "0x46d6",
+        "0x46de"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x4494",
+      "tableAddress": "0x4498",
+      "jumpBase": "0x4498",
+      "entrySize": 2,
+      "numEntries": 3,
+      "targets": [
+        "0x43a2",
+        "0x46c8",
+        "0x46d6"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x5460",
+      "tableAddress": "0x5464",
+      "jumpBase": "0x5464",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x548a",
+        "0x5498",
+        "0x54a4",
+        "0x54ba",
+        "0x54d4",
+        "0x54f2",
+        "0x5514",
+        "0x553a",
+        "0x5564",
+        "0x5592"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

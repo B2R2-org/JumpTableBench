@@ -1,0 +1,107 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "sh4-gcc/coreutils-9.9-gcc-pie-os-cat",
+  "arch": "sh4",
+  "compiler": "gcc",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x2046",
+      "tableAddress": "0x204c",
+      "jumpBase": "0x204a",
+      "entrySize": 2,
+      "numEntries": 21,
+      "targets": [
+        "0x1fd2",
+        "0x2032",
+        "0x2084",
+        "0x208a",
+        "0x2094",
+        "0x20e4",
+        "0x20ee",
+        "0x20f4"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x3f6e",
+      "tableAddress": "0x3f74",
+      "jumpBase": "0x3f72",
+      "entrySize": 2,
+      "numEntries": 11,
+      "targets": [
+        "0x3f90",
+        "0x3fa8",
+        "0x3fec",
+        "0x4128",
+        "0x4148",
+        "0x4178",
+        "0x41aa",
+        "0x41ca",
+        "0x41ea"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x43a0",
+      "tableAddress": "0x43a4",
+      "jumpBase": "0x43a4",
+      "entrySize": 2,
+      "numEntries": 36,
+      "targets": [
+        "0x42b2",
+        "0x4372",
+        "0x43ec",
+        "0x43fc",
+        "0x4484",
+        "0x4672",
+        "0x4676",
+        "0x468c",
+        "0x4690",
+        "0x4694",
+        "0x46a6",
+        "0x46ae"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x4464",
+      "tableAddress": "0x4468",
+      "jumpBase": "0x4468",
+      "entrySize": 2,
+      "numEntries": 3,
+      "targets": [
+        "0x4372",
+        "0x4698",
+        "0x46a6"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x5274",
+      "tableAddress": "0x5278",
+      "jumpBase": "0x5278",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x529e",
+        "0x52ac",
+        "0x52b8",
+        "0x52ce",
+        "0x52e8",
+        "0x5306",
+        "0x5328",
+        "0x534e",
+        "0x5378",
+        "0x53a6"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

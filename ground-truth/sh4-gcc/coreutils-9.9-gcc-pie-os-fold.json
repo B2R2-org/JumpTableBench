@@ -1,0 +1,114 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "sh4-gcc/coreutils-9.9-gcc-pie-os-fold",
+  "arch": "sh4",
+  "compiler": "gcc",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x3a0e",
+      "tableAddress": "0x3a14",
+      "jumpBase": "0x3a12",
+      "entrySize": 2,
+      "numEntries": 11,
+      "targets": [
+        "0x3a30",
+        "0x3a48",
+        "0x3a8c",
+        "0x3bc8",
+        "0x3be8",
+        "0x3c18",
+        "0x3c4a",
+        "0x3c6a",
+        "0x3c8a"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x3e40",
+      "tableAddress": "0x3e44",
+      "jumpBase": "0x3e44",
+      "entrySize": 2,
+      "numEntries": 36,
+      "targets": [
+        "0x3d52",
+        "0x3e12",
+        "0x3e8c",
+        "0x3e9c",
+        "0x3f24",
+        "0x4112",
+        "0x4116",
+        "0x412c",
+        "0x4130",
+        "0x4134",
+        "0x4146",
+        "0x414e"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x3f04",
+      "tableAddress": "0x3f08",
+      "jumpBase": "0x3f08",
+      "entrySize": 2,
+      "numEntries": 3,
+      "targets": [
+        "0x3e12",
+        "0x4138",
+        "0x4146"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x4cb0",
+      "tableAddress": "0x4cb4",
+      "jumpBase": "0x4cb4",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x4cda",
+        "0x4ce8",
+        "0x4cf4",
+        "0x4d0a",
+        "0x4d24",
+        "0x4d42",
+        "0x4d64",
+        "0x4d8a",
+        "0x4db4",
+        "0x4de2"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x578e",
+      "tableAddress": "0x57b8",
+      "jumpBase": "0x5792",
+      "entrySize": 2,
+      "numEntries": 54,
+      "targets": [
+        "0x5708",
+        "0x5838",
+        "0x589a",
+        "0x58cc",
+        "0x5932",
+        "0x5956",
+        "0x595a",
+        "0x5976",
+        "0x59ce",
+        "0x5a34",
+        "0x5a78",
+        "0x5abc",
+        "0x5b1a",
+        "0x5b28",
+        "0x5b6c"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

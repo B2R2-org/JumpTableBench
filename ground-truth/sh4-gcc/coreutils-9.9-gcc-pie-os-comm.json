@@ -1,0 +1,105 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "sh4-gcc/coreutils-9.9-gcc-pie-os-comm",
+  "arch": "sh4",
+  "compiler": "gcc",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x203a",
+      "tableAddress": "0x2040",
+      "jumpBase": "0x203e",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x2024",
+        "0x206e",
+        "0x2076",
+        "0x207e",
+        "0x2082",
+        "0x20d0"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x3c82",
+      "tableAddress": "0x3c88",
+      "jumpBase": "0x3c86",
+      "entrySize": 2,
+      "numEntries": 11,
+      "targets": [
+        "0x3ca4",
+        "0x3cbc",
+        "0x3d00",
+        "0x3e3c",
+        "0x3e5c",
+        "0x3e8c",
+        "0x3ebe",
+        "0x3ede",
+        "0x3efe"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x40b4",
+      "tableAddress": "0x40b8",
+      "jumpBase": "0x40b8",
+      "entrySize": 2,
+      "numEntries": 36,
+      "targets": [
+        "0x3fc6",
+        "0x4086",
+        "0x4100",
+        "0x4110",
+        "0x4198",
+        "0x4386",
+        "0x438a",
+        "0x43a0",
+        "0x43a4",
+        "0x43a8",
+        "0x43ba",
+        "0x43c2"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x4178",
+      "tableAddress": "0x417c",
+      "jumpBase": "0x417c",
+      "entrySize": 2,
+      "numEntries": 3,
+      "targets": [
+        "0x4086",
+        "0x43ac",
+        "0x43ba"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x5020",
+      "tableAddress": "0x5024",
+      "jumpBase": "0x5024",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x504a",
+        "0x5058",
+        "0x5064",
+        "0x507a",
+        "0x5094",
+        "0x50b2",
+        "0x50d4",
+        "0x50fa",
+        "0x5124",
+        "0x5152"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

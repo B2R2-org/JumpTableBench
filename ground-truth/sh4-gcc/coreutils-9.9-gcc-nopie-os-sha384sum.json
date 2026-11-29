@@ -1,0 +1,108 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "sh4-gcc/coreutils-9.9-gcc-nopie-os-sha384sum",
+  "arch": "sh4",
+  "compiler": "gcc",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x401e6e",
+      "tableAddress": "0x401e74",
+      "jumpBase": "0x401e72",
+      "entrySize": 2,
+      "numEntries": 17,
+      "targets": [
+        "0x401e56",
+        "0x401e96",
+        "0x401ea6",
+        "0x401eb8",
+        "0x401ec6",
+        "0x401ece",
+        "0x401ede",
+        "0x401ee4",
+        "0x401f28"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x40dc50",
+      "tableAddress": "0x40dc54",
+      "jumpBase": "0x40dc54",
+      "entrySize": 2,
+      "numEntries": 11,
+      "targets": [
+        "0x40dc6e",
+        "0x40dc86",
+        "0x40dcc4",
+        "0x40ddf6",
+        "0x40de0e",
+        "0x40de24",
+        "0x40de52",
+        "0x40de88",
+        "0x40dea0"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x40e022",
+      "tableAddress": "0x40e028",
+      "jumpBase": "0x40e026",
+      "entrySize": 2,
+      "numEntries": 36,
+      "targets": [
+        "0x40df5a",
+        "0x40dff6",
+        "0x40e070",
+        "0x40e07e",
+        "0x40e114",
+        "0x40e302",
+        "0x40e306",
+        "0x40e31c",
+        "0x40e320",
+        "0x40e324",
+        "0x40e336",
+        "0x40e33e"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x40e0e4",
+      "tableAddress": "0x40e0e8",
+      "jumpBase": "0x40e0e8",
+      "entrySize": 2,
+      "numEntries": 3,
+      "targets": [
+        "0x40dff6",
+        "0x40e328",
+        "0x40e336"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x40ec30",
+      "tableAddress": "0x40ec34",
+      "jumpBase": "0x40ec34",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x40ec56",
+        "0x40ec70",
+        "0x40ec8e",
+        "0x40ecb0",
+        "0x40ecc6",
+        "0x40ecd6",
+        "0x40ecf4",
+        "0x40ed16",
+        "0x40ed3c",
+        "0x40ed66"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

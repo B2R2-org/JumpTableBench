@@ -1,0 +1,88 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "sh4-gcc/coreutils-9.9-gcc-nopie-os-rmdir",
+  "arch": "sh4",
+  "compiler": "gcc",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x402e90",
+      "tableAddress": "0x402e94",
+      "jumpBase": "0x402e94",
+      "entrySize": 2,
+      "numEntries": 11,
+      "targets": [
+        "0x402eae",
+        "0x402ec6",
+        "0x402f04",
+        "0x403036",
+        "0x40304e",
+        "0x403064",
+        "0x403092",
+        "0x4030c8",
+        "0x4030e0"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x403262",
+      "tableAddress": "0x403268",
+      "jumpBase": "0x403266",
+      "entrySize": 2,
+      "numEntries": 36,
+      "targets": [
+        "0x40319a",
+        "0x403236",
+        "0x4032b0",
+        "0x4032be",
+        "0x403354",
+        "0x403542",
+        "0x403546",
+        "0x40355c",
+        "0x403560",
+        "0x403564",
+        "0x403576",
+        "0x40357e"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x403324",
+      "tableAddress": "0x403328",
+      "jumpBase": "0x403328",
+      "entrySize": 2,
+      "numEntries": 3,
+      "targets": [
+        "0x403236",
+        "0x403568",
+        "0x403576"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x403e64",
+      "tableAddress": "0x403e68",
+      "jumpBase": "0x403e68",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x403e8a",
+        "0x403ea4",
+        "0x403ec2",
+        "0x403ee4",
+        "0x403efa",
+        "0x403f0a",
+        "0x403f28",
+        "0x403f4a",
+        "0x403f70",
+        "0x403f9a"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

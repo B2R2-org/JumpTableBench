@@ -1,0 +1,114 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "sh4-gcc/coreutils-9.9-gcc-nopie-os-fold",
+  "arch": "sh4",
+  "compiler": "gcc",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x403404",
+      "tableAddress": "0x403408",
+      "jumpBase": "0x403408",
+      "entrySize": 2,
+      "numEntries": 11,
+      "targets": [
+        "0x403422",
+        "0x40343a",
+        "0x403478",
+        "0x4035aa",
+        "0x4035c2",
+        "0x4035d8",
+        "0x403606",
+        "0x40363c",
+        "0x403654"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x4037d6",
+      "tableAddress": "0x4037dc",
+      "jumpBase": "0x4037da",
+      "entrySize": 2,
+      "numEntries": 36,
+      "targets": [
+        "0x40370e",
+        "0x4037aa",
+        "0x403824",
+        "0x403832",
+        "0x4038c8",
+        "0x403ab6",
+        "0x403aba",
+        "0x403ad0",
+        "0x403ad4",
+        "0x403ad8",
+        "0x403aea",
+        "0x403af2"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x403898",
+      "tableAddress": "0x40389c",
+      "jumpBase": "0x40389c",
+      "entrySize": 2,
+      "numEntries": 3,
+      "targets": [
+        "0x4037aa",
+        "0x403adc",
+        "0x403aea"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x4043d8",
+      "tableAddress": "0x4043dc",
+      "jumpBase": "0x4043dc",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x4043fe",
+        "0x404418",
+        "0x404436",
+        "0x404458",
+        "0x40446e",
+        "0x40447e",
+        "0x40449c",
+        "0x4044be",
+        "0x4044e4",
+        "0x40450e"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x404c9c",
+      "tableAddress": "0x404cbc",
+      "jumpBase": "0x404ca0",
+      "entrySize": 2,
+      "numEntries": 54,
+      "targets": [
+        "0x404c10",
+        "0x404d38",
+        "0x404d82",
+        "0x404d96",
+        "0x404dba",
+        "0x404e06",
+        "0x404e2e",
+        "0x404e48",
+        "0x404ea0",
+        "0x404f24",
+        "0x404f68",
+        "0x404fac",
+        "0x405040",
+        "0x40504a",
+        "0x40508e"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

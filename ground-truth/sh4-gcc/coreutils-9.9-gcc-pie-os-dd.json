@@ -1,0 +1,114 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "sh4-gcc/coreutils-9.9-gcc-pie-os-dd",
+  "arch": "sh4",
+  "compiler": "gcc",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x78b2",
+      "tableAddress": "0x78b8",
+      "jumpBase": "0x78b6",
+      "entrySize": 2,
+      "numEntries": 11,
+      "targets": [
+        "0x78d4",
+        "0x78ec",
+        "0x7930",
+        "0x7a6c",
+        "0x7a8c",
+        "0x7abc",
+        "0x7aee",
+        "0x7b0e",
+        "0x7b2e"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x7ce4",
+      "tableAddress": "0x7ce8",
+      "jumpBase": "0x7ce8",
+      "entrySize": 2,
+      "numEntries": 36,
+      "targets": [
+        "0x7bf6",
+        "0x7cb6",
+        "0x7d30",
+        "0x7d40",
+        "0x7dc8",
+        "0x7fb6",
+        "0x7fba",
+        "0x7fd0",
+        "0x7fd4",
+        "0x7fd8",
+        "0x7fea",
+        "0x7ff2"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x7da8",
+      "tableAddress": "0x7dac",
+      "jumpBase": "0x7dac",
+      "entrySize": 2,
+      "numEntries": 3,
+      "targets": [
+        "0x7cb6",
+        "0x7fdc",
+        "0x7fea"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x8b54",
+      "tableAddress": "0x8b58",
+      "jumpBase": "0x8b58",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x8b7e",
+        "0x8b8c",
+        "0x8b98",
+        "0x8bae",
+        "0x8bc8",
+        "0x8be6",
+        "0x8c08",
+        "0x8c2e",
+        "0x8c58",
+        "0x8c86"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x94ea",
+      "tableAddress": "0x9514",
+      "jumpBase": "0x94ee",
+      "entrySize": 2,
+      "numEntries": 54,
+      "targets": [
+        "0x9464",
+        "0x9594",
+        "0x95f6",
+        "0x9628",
+        "0x968e",
+        "0x96b2",
+        "0x96b6",
+        "0x96d2",
+        "0x972a",
+        "0x9790",
+        "0x97d4",
+        "0x9818",
+        "0x9876",
+        "0x9884",
+        "0x98c8"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

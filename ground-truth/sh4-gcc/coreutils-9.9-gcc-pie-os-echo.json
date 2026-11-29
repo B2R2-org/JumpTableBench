@@ -1,0 +1,127 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "sh4-gcc/coreutils-9.9-gcc-pie-os-echo",
+  "arch": "sh4",
+  "compiler": "gcc",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x1ae0",
+      "tableAddress": "0x1ae4",
+      "jumpBase": "0x1ae4",
+      "entrySize": 2,
+      "numEntries": 29,
+      "targets": [
+        "0x19a6",
+        "0x1ac4",
+        "0x1b1e",
+        "0x1b20",
+        "0x1b2c",
+        "0x1b30",
+        "0x1b34",
+        "0x1b38",
+        "0x1b3c",
+        "0x1b40",
+        "0x1b44",
+        "0x1c54"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x1db6",
+      "tableAddress": "0x1dbc",
+      "jumpBase": "0x1dba",
+      "entrySize": 2,
+      "numEntries": 5,
+      "targets": [
+        "0x1d82",
+        "0x1d8a",
+        "0x1d8e",
+        "0x1d92",
+        "0x1d96"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x240e",
+      "tableAddress": "0x2414",
+      "jumpBase": "0x2412",
+      "entrySize": 2,
+      "numEntries": 11,
+      "targets": [
+        "0x2430",
+        "0x2448",
+        "0x248c",
+        "0x25c8",
+        "0x25e8",
+        "0x2618",
+        "0x264a",
+        "0x266a",
+        "0x268a"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x2840",
+      "tableAddress": "0x2844",
+      "jumpBase": "0x2844",
+      "entrySize": 2,
+      "numEntries": 36,
+      "targets": [
+        "0x2752",
+        "0x2812",
+        "0x288c",
+        "0x289c",
+        "0x2924",
+        "0x2b12",
+        "0x2b16",
+        "0x2b2c",
+        "0x2b30",
+        "0x2b34",
+        "0x2b46",
+        "0x2b4e"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x2904",
+      "tableAddress": "0x2908",
+      "jumpBase": "0x2908",
+      "entrySize": 2,
+      "numEntries": 3,
+      "targets": [
+        "0x2812",
+        "0x2b38",
+        "0x2b46"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x36b0",
+      "tableAddress": "0x36b4",
+      "jumpBase": "0x36b4",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x36da",
+        "0x36e8",
+        "0x36f4",
+        "0x370a",
+        "0x3724",
+        "0x3742",
+        "0x3764",
+        "0x378a",
+        "0x37b4",
+        "0x37e2"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

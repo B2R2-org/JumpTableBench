@@ -1,0 +1,105 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "sh4-gcc/coreutils-9.9-gcc-nopie-os-comm",
+  "arch": "sh4",
+  "compiler": "gcc",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x401d98",
+      "tableAddress": "0x401d9c",
+      "jumpBase": "0x401d9c",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x401d7e",
+        "0x401e06",
+        "0x401e0e",
+        "0x401e14",
+        "0x401e18",
+        "0x401e58"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x403548",
+      "tableAddress": "0x40354c",
+      "jumpBase": "0x40354c",
+      "entrySize": 2,
+      "numEntries": 11,
+      "targets": [
+        "0x403566",
+        "0x40357e",
+        "0x4035bc",
+        "0x4036ee",
+        "0x403706",
+        "0x40371c",
+        "0x40374a",
+        "0x403780",
+        "0x403798"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x40391a",
+      "tableAddress": "0x403920",
+      "jumpBase": "0x40391e",
+      "entrySize": 2,
+      "numEntries": 36,
+      "targets": [
+        "0x403852",
+        "0x4038ee",
+        "0x403968",
+        "0x403976",
+        "0x403a0c",
+        "0x403bfa",
+        "0x403bfe",
+        "0x403c14",
+        "0x403c18",
+        "0x403c1c",
+        "0x403c2e",
+        "0x403c36"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x4039dc",
+      "tableAddress": "0x4039e0",
+      "jumpBase": "0x4039e0",
+      "entrySize": 2,
+      "numEntries": 3,
+      "targets": [
+        "0x4038ee",
+        "0x403c20",
+        "0x403c2e"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x4045b8",
+      "tableAddress": "0x4045bc",
+      "jumpBase": "0x4045bc",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x4045de",
+        "0x4045f8",
+        "0x404616",
+        "0x404638",
+        "0x40464e",
+        "0x40465e",
+        "0x40467c",
+        "0x40469e",
+        "0x4046c4",
+        "0x4046ee"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

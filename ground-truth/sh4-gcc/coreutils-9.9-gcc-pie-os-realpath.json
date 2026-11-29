@@ -1,0 +1,88 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "sh4-gcc/coreutils-9.9-gcc-pie-os-realpath",
+  "arch": "sh4",
+  "compiler": "gcc",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x528e",
+      "tableAddress": "0x5294",
+      "jumpBase": "0x5292",
+      "entrySize": 2,
+      "numEntries": 11,
+      "targets": [
+        "0x52b0",
+        "0x52c8",
+        "0x530c",
+        "0x5448",
+        "0x5468",
+        "0x5498",
+        "0x54ca",
+        "0x54ea",
+        "0x550a"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x56c0",
+      "tableAddress": "0x56c4",
+      "jumpBase": "0x56c4",
+      "entrySize": 2,
+      "numEntries": 36,
+      "targets": [
+        "0x55d2",
+        "0x5692",
+        "0x570c",
+        "0x571c",
+        "0x57a4",
+        "0x5992",
+        "0x5996",
+        "0x59ac",
+        "0x59b0",
+        "0x59b4",
+        "0x59c6",
+        "0x59ce"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x5784",
+      "tableAddress": "0x5788",
+      "jumpBase": "0x5788",
+      "entrySize": 2,
+      "numEntries": 3,
+      "targets": [
+        "0x5692",
+        "0x59b8",
+        "0x59c6"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x6554",
+      "tableAddress": "0x6558",
+      "jumpBase": "0x6558",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x657e",
+        "0x658c",
+        "0x6598",
+        "0x65ae",
+        "0x65c8",
+        "0x65e6",
+        "0x6608",
+        "0x662e",
+        "0x6658",
+        "0x6686"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

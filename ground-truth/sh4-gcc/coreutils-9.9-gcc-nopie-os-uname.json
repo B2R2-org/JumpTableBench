@@ -1,0 +1,109 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "sh4-gcc/coreutils-9.9-gcc-nopie-os-uname",
+  "arch": "sh4",
+  "compiler": "gcc",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x4018b2",
+      "tableAddress": "0x4018b8",
+      "jumpBase": "0x4018b6",
+      "entrySize": 2,
+      "numEntries": 22,
+      "targets": [
+        "0x40182c",
+        "0x4018e4",
+        "0x40191e",
+        "0x401924",
+        "0x401928",
+        "0x40192c",
+        "0x401930",
+        "0x401934",
+        "0x401938",
+        "0x40193e"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x402758",
+      "tableAddress": "0x40275c",
+      "jumpBase": "0x40275c",
+      "entrySize": 2,
+      "numEntries": 11,
+      "targets": [
+        "0x402776",
+        "0x40278e",
+        "0x4027cc",
+        "0x4028fe",
+        "0x402916",
+        "0x40292c",
+        "0x40295a",
+        "0x402990",
+        "0x4029a8"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x402b2a",
+      "tableAddress": "0x402b30",
+      "jumpBase": "0x402b2e",
+      "entrySize": 2,
+      "numEntries": 36,
+      "targets": [
+        "0x402a62",
+        "0x402afe",
+        "0x402b78",
+        "0x402b86",
+        "0x402c1c",
+        "0x402e0a",
+        "0x402e0e",
+        "0x402e24",
+        "0x402e28",
+        "0x402e2c",
+        "0x402e3e",
+        "0x402e46"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x402bec",
+      "tableAddress": "0x402bf0",
+      "jumpBase": "0x402bf0",
+      "entrySize": 2,
+      "numEntries": 3,
+      "targets": [
+        "0x402afe",
+        "0x402e30",
+        "0x402e3e"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x40372c",
+      "tableAddress": "0x403730",
+      "jumpBase": "0x403730",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x403752",
+        "0x40376c",
+        "0x40378a",
+        "0x4037ac",
+        "0x4037c2",
+        "0x4037d2",
+        "0x4037f0",
+        "0x403812",
+        "0x403838",
+        "0x403862"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

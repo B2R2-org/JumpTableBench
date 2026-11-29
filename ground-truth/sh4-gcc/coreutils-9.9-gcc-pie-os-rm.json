@@ -1,0 +1,107 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "sh4-gcc/coreutils-9.9-gcc-pie-os-rm",
+  "arch": "sh4",
+  "compiler": "gcc",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x2304",
+      "tableAddress": "0x2308",
+      "jumpBase": "0x2308",
+      "entrySize": 2,
+      "numEntries": 19,
+      "targets": [
+        "0x2296",
+        "0x2332",
+        "0x2362",
+        "0x23b2",
+        "0x2428",
+        "0x244e",
+        "0x2486",
+        "0x248c"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x7296",
+      "tableAddress": "0x729c",
+      "jumpBase": "0x729a",
+      "entrySize": 2,
+      "numEntries": 11,
+      "targets": [
+        "0x72b8",
+        "0x72d0",
+        "0x7314",
+        "0x7450",
+        "0x7470",
+        "0x74a0",
+        "0x74d2",
+        "0x74f2",
+        "0x7512"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x76c8",
+      "tableAddress": "0x76cc",
+      "jumpBase": "0x76cc",
+      "entrySize": 2,
+      "numEntries": 36,
+      "targets": [
+        "0x75da",
+        "0x769a",
+        "0x7714",
+        "0x7724",
+        "0x77ac",
+        "0x799a",
+        "0x799e",
+        "0x79b4",
+        "0x79b8",
+        "0x79bc",
+        "0x79ce",
+        "0x79d6"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x778c",
+      "tableAddress": "0x7790",
+      "jumpBase": "0x7790",
+      "entrySize": 2,
+      "numEntries": 3,
+      "targets": [
+        "0x769a",
+        "0x79c0",
+        "0x79ce"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x85fc",
+      "tableAddress": "0x8600",
+      "jumpBase": "0x8600",
+      "entrySize": 2,
+      "numEntries": 10,
+      "targets": [
+        "0x8626",
+        "0x8634",
+        "0x8640",
+        "0x8656",
+        "0x8670",
+        "0x868e",
+        "0x86b0",
+        "0x86d6",
+        "0x8700",
+        "0x872e"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}
