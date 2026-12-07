@@ -8,8 +8,9 @@ reads a target out of a table in the binary. Recovering those tables is what
 decides whether a reconstructed CFG is complete, and getting it wrong is silent.
 This repository pins down the right answer for real binaries per
 architecture (x86, x64, 32-bit ARM, AArch64, MIPS, RISC-V, PowerPC, m68k,
-S390, SPARC, Alpha, PA-RISC and SH-4) so that a regression shows up as a
-failing check rather than as a quietly worse CFG.
+S390, SPARC, Alpha, PA-RISC and SH-4), ELF images for all of them and PE
+images as well for x86 and x64, so that a regression shows up as a failing
+check rather than as a quietly worse CFG.
 
 ## What is here
 
@@ -31,16 +32,18 @@ scripts/                          generate shasums, pack tarballs, find redundan
 
 ## Dataset Overview
 
-Every case is a stripped binary, built both as a PIE and as a non-PIE, named
-`<project>-<version>-<compiler>-<pie|nopie>-<opt>-<program>`:
+Every case is a stripped binary. An ELF case is built both as a PIE and as a
+non-PIE, named `<project>-<version>-<compiler>-<pie|nopie>-<opt>-<program>`.
+A PE case is built once by MSVC, relocatable (`/DYNAMICBASE`) and without its
+PDB, named `<project>-<version>-msvc-<opt>-<program>`:
 
 | | |
 | -- | -- |
 | projects | GNU coreutils 9.9 and GNU binutils 2.45 |
-| compilers | gcc 16.2.0 and clang 23.0.0 |
+| compilers | gcc 16.2.0 and clang 23.0.0, and MSVC 19.44 for `x86` and `x64` |
 | architectures | `x86`, `x64`, ARMv7 as `armhf` (hard float) and `armel` (soft float), `aarch64`, big-endian MIPS32r2 (o32) and MIPS64r2 (n64) as `mips32` and `mips64`, RV32GC (ilp32d) and RV64GC (lp64d) as `riscv32` and `riscv64`, big-endian 32-bit PowerPC (SysV, hard float) and 64-bit PowerPC (ELFv1) as `ppc32` and `ppc64`, the Motorola 68020 as `m68k`, big-endian 31-bit S/390 and 64-bit z/Architecture as `s390` and `s390x`, 64-bit SPARC V9 as `sparcv9`, Alpha as `alpha`, big-endian 32-bit PA-RISC 1.1 as `hppa`, and little-endian SuperH SH-4 as `sh4` |
-| binaries | 546 (`x86`), 548 (`x64`), 397 each (`armhf`, `armel`), 548 (`aarch64`), 409 (`mips32`), 548 (`mips64`), 546 each (`riscv32`, `riscv64`), 548 each (`ppc32`, `ppc64`), 276 (`m68k`), 276 (`s390`), 548 (`s390x`), 276 (`sparcv9`), 276 (`alpha`), 274 (`hppa`) and 274 (`sh4`), of which 24, 24, 6, 24, 18, 24, 24, 24, 12, 12, 24, 12, 12, 12 and 12 are from binutils |
-| tables | 10,458 (`x86`), 9,582 (`x64`), 5,279 each (`armhf`, `armel`), 5,581 (`aarch64`), 9,287 (`mips32`), 10,280 (`mips64`), 8,964 (`riscv32`), 8,273 (`riscv64`), 4,948 (`ppc32`), 4,528 (`ppc64`), 4,736 (`m68k`), 5,835 (`s390`), 11,861 (`s390x`), 4,006 (`sparcv9`), 4,066 (`alpha`), 5,423 (`hppa`) and 5,454 (`sh4`) |
+| binaries | 684 (`x86`), 686 (`x64`), 397 each (`armhf`, `armel`), 548 (`aarch64`), 409 (`mips32`), 548 (`mips64`), 546 each (`riscv32`, `riscv64`), 548 each (`ppc32`, `ppc64`), 276 (`m68k`), 276 (`s390`), 548 (`s390x`), 276 (`sparcv9`), 276 (`alpha`), 274 (`hppa`) and 274 (`sh4`), of which 30, 30, 6, 24, 18, 24, 24, 24, 12, 12, 24, 12, 12, 12 and 12 are from binutils |
+| tables | 15,460 (`x86`), 13,352 (`x64`), 5,279 each (`armhf`, `armel`), 5,581 (`aarch64`), 9,287 (`mips32`), 10,280 (`mips64`), 8,964 (`riscv32`), 8,273 (`riscv64`), 4,948 (`ppc32`), 4,528 (`ppc64`), 4,736 (`m68k`), 5,835 (`s390`), 11,861 (`s390x`), 4,006 (`sparcv9`), 4,066 (`alpha`), 5,423 (`hppa`) and 5,454 (`sh4`) |
 
 - We exclude 37 coreutils programs (e.g., ls, vdir, test, true, yes) whose jump tables are already covered by another included program, to avoid redundant evaluation. Two tables count as the same when their kind, entry size, entry count, and targets relative to the indirect branch all match; `scripts/find-redundant.py` lists any case that adds no distinct table.
 - We keep three binutils programs: `as-new`, `objdump` and `readelf`. The other seven link the same libbfd, so they add only about 10% of the distinct binutils tables but would take over 60% of the binutils scoring time.
@@ -58,6 +61,19 @@ kind, entry size, entry count, and target count at that level.
 - We leave out `-O0` and `-O1` because they add little: gcc builds almost no jump table at `-O0`, and 85-89% of the `-O1` tables have an `-O2` counterpart.
 - We leave out `-O3` and `-Oz` to keep the scoring time short. So far, every jump table bug B2R2 has hit at those levels also showed up at `-O2` or `-Os`.
 - clang builds no `stdbuf`, and gcc builds none for the non-PIE `x86` build.
+
+### MSVC
+
+`x86` and `x64` also take MSVC at `/O2` and `/Od`, binutils included, as
+`x86-msvc` and `x64-msvc`: 138 binaries each, 6 of them from binutils, with
+5,002 and 3,770 tables. B2R2 already gets every jump table right at every
+optimization level of both, so we leave levels out only to keep the scoring
+time short:
+
+- We take `/Od` where gcc and clang take `-Os`: MSVC builds about as many jump tables at `/Od` as at `/O2`, and 21% (`x86`) and 59% (`x64`) of them have no `/O2` counterpart. We leave out `/O1`, at which MSVC builds far fewer tables, 1,211 (`x86`) and 49 (`x64`) over all 115 programs against 4,409 and 3,298 at `/O2`, and 59-81% of them have an `/O2` counterpart.
+- We leave out `/Ox` because it mostly repeats `/O2`: 81-83% of its tables have an `/O2` counterpart.
+- The program list is the one the other configurations share, so it also leaves out `kill` and `uptime`, which gcc and clang do not build. Unlike for gcc and clang on `x86` and `x64`, the coreutils programs it leaves out hold a few tables that no program in it has: 25 (`x86`) and 6 (`x64`) of the distinct coreutils tables, or 5% and 2%.
+- The ground truth writes `/O2` as `O2` and `/Od` as `O0` in `optLevel`.
 
 ### ARM
 

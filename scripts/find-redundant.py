@@ -16,7 +16,11 @@ def key(table):
 
 def parse(path):
   name = os.path.basename(path)[:-len(".json")]
-  project, _, compiler, _, _, program = name.split("-", 5)
+  project, _, compiler, rest = name.split("-", 3)
+  # An MSVC case is built once, so its name has no <pie|nopie> field.
+  if compiler != "msvc":
+    rest = rest.split("-", 1)[1]
+  _, program = rest.split("-", 1)
   return project, compiler, program
 
 owners = collections.defaultdict(lambda: collections.defaultdict(set))
