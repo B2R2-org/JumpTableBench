@@ -1,0 +1,99 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "aarch64-macos/coreutils-9.9-clang-pie-o0-fold",
+  "arch": "aarch64",
+  "compiler": "clang",
+  "optLevel": "O0",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x100004d00",
+      "tableAddress": "0x10000ad80",
+      "jumpBase": "0x100004cf4",
+      "entrySize": 4,
+      "numEntries": 127,
+      "targets": [
+        "0x100004d04",
+        "0x100004f64",
+        "0x100005188",
+        "0x100005194",
+        "0x1000051a0",
+        "0x1000051ac",
+        "0x1000051b8",
+        "0x1000051c4",
+        "0x1000051d0",
+        "0x1000051dc",
+        "0x100005274",
+        "0x1000052ac",
+        "0x1000052c0",
+        "0x1000052cc",
+        "0x1000052f0",
+        "0x100005410",
+        "0x10000541c"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100006f20",
+      "tableAddress": "0x10000afac",
+      "jumpBase": "0x100006f14",
+      "entrySize": 4,
+      "numEntries": 10,
+      "targets": [
+        "0x100006f24",
+        "0x100006f28",
+        "0x100006f4c",
+        "0x100006f7c",
+        "0x100006fb8",
+        "0x100007000",
+        "0x100007054",
+        "0x1000070b4",
+        "0x100007120",
+        "0x10000719c"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100008cc8",
+      "tableAddress": "0x10000c9e8",
+      "jumpBase": "0x100008cbc",
+      "entrySize": 4,
+      "numEntries": 54,
+      "targets": [
+        "0x100008ccc",
+        "0x100008ce0",
+        "0x100008cf4",
+        "0x100008cfc",
+        "0x100008d14",
+        "0x100008d2c",
+        "0x100008d44",
+        "0x100008d5c",
+        "0x100008d74",
+        "0x100008d8c",
+        "0x100008da4",
+        "0x100008dbc",
+        "0x100008dd0",
+        "0x100008de8",
+        "0x100008e00"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x1000095b0",
+      "tableAddress": "0x10000cac8",
+      "jumpBase": "0x1000095a4",
+      "entrySize": 4,
+      "numEntries": 108,
+      "targets": [
+        "0x1000095b4",
+        "0x1000095c8",
+        "0x100009604"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

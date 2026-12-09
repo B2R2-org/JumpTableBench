@@ -1,0 +1,80 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "aarch64-macos/coreutils-9.9-clang-pie-os-rmdir",
+  "arch": "aarch64",
+  "compiler": "clang",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x100002d00",
+      "tableAddress": "0x100005740",
+      "jumpBase": "0x100002d04",
+      "entrySize": 1,
+      "numEntries": 11,
+      "targets": [
+        "0x100002d04",
+        "0x100002d30",
+        "0x100002d94",
+        "0x100002dac",
+        "0x100002db0",
+        "0x100002dd0",
+        "0x100002dd4",
+        "0x100002df4",
+        "0x100002e00",
+        "0x100002e78"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100002fb4",
+      "tableAddress": "0x10000574b",
+      "jumpBase": "0x100002fb8",
+      "entrySize": 1,
+      "numEntries": 127,
+      "targets": [
+        "0x100002fb8",
+        "0x100003054",
+        "0x10000307c",
+        "0x10000308c",
+        "0x100003090",
+        "0x1000030a4",
+        "0x1000030b4",
+        "0x1000030bc",
+        "0x1000030c4",
+        "0x1000030cc",
+        "0x1000030d0",
+        "0x1000030e0",
+        "0x100003104",
+        "0x10000311c",
+        "0x100003124",
+        "0x100003198",
+        "0x1000031dc"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x1000044e4",
+      "tableAddress": "0x100005802",
+      "jumpBase": "0x1000044e8",
+      "entrySize": 1,
+      "numEntries": 10,
+      "targets": [
+        "0x1000044e8",
+        "0x1000044fc",
+        "0x100004518",
+        "0x10000453c",
+        "0x100004550",
+        "0x10000456c",
+        "0x100004590",
+        "0x1000045ac",
+        "0x1000045ec",
+        "0x100004614"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "aarch64-macos/coreutils-9.9-clang-pie-o0-timeout",
+  "arch": "aarch64",
+  "compiler": "clang",
+  "optLevel": "O0",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x1000057d8",
+      "tableAddress": "0x10000b444",
+      "jumpBase": "0x1000057cc",
+      "entrySize": 4,
+      "numEntries": 127,
+      "targets": [
+        "0x1000057dc",
+        "0x100005a3c",
+        "0x100005c60",
+        "0x100005c6c",
+        "0x100005c78",
+        "0x100005c84",
+        "0x100005c90",
+        "0x100005c9c",
+        "0x100005ca8",
+        "0x100005cb4",
+        "0x100005d4c",
+        "0x100005d84",
+        "0x100005d98",
+        "0x100005da4",
+        "0x100005dc8",
+        "0x100005ee8",
+        "0x100005ef4"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x10000914c",
+      "tableAddress": "0x10000b670",
+      "jumpBase": "0x100009140",
+      "entrySize": 4,
+      "numEntries": 10,
+      "targets": [
+        "0x100009150",
+        "0x100009154",
+        "0x100009178",
+        "0x1000091a8",
+        "0x1000091e4",
+        "0x10000922c",
+        "0x100009280",
+        "0x1000092e0",
+        "0x10000934c",
+        "0x1000093c8"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

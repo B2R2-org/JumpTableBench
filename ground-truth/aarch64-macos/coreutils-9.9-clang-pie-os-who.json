@@ -1,0 +1,176 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "aarch64-macos/coreutils-9.9-clang-pie-os-who",
+  "arch": "aarch64",
+  "compiler": "clang",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x1000009bc",
+      "tableAddress": "0x10000b890",
+      "jumpBase": "0x1000009c0",
+      "entrySize": 1,
+      "numEntries": 32,
+      "targets": [
+        "0x1000009c0",
+        "0x100000a38",
+        "0x100000a44",
+        "0x100000a54",
+        "0x100000a64",
+        "0x100000a74",
+        "0x100000a88",
+        "0x100000a94",
+        "0x100000aa0",
+        "0x100000abc",
+        "0x100000acc",
+        "0x100000ad8",
+        "0x100000ae4",
+        "0x100000c94"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x10000390c",
+      "tableAddress": "0x10000b8c4",
+      "jumpBase": "0x100003910",
+      "entrySize": 1,
+      "numEntries": 11,
+      "targets": [
+        "0x100003910",
+        "0x10000393c",
+        "0x1000039a0",
+        "0x1000039b8",
+        "0x1000039bc",
+        "0x1000039dc",
+        "0x1000039e0",
+        "0x100003a00",
+        "0x100003a0c",
+        "0x100003a84"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100003bc0",
+      "tableAddress": "0x10000b8cf",
+      "jumpBase": "0x100003bc4",
+      "entrySize": 1,
+      "numEntries": 127,
+      "targets": [
+        "0x100003bc4",
+        "0x100003c60",
+        "0x100003c88",
+        "0x100003c98",
+        "0x100003c9c",
+        "0x100003cb0",
+        "0x100003cc0",
+        "0x100003cc8",
+        "0x100003cd0",
+        "0x100003cd8",
+        "0x100003cdc",
+        "0x100003cec",
+        "0x100003d10",
+        "0x100003d28",
+        "0x100003d30",
+        "0x100003da4",
+        "0x100003de8"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100005470",
+      "tableAddress": "0x10000b986",
+      "jumpBase": "0x100005474",
+      "entrySize": 1,
+      "numEntries": 10,
+      "targets": [
+        "0x100005474",
+        "0x100005488",
+        "0x1000054a4",
+        "0x1000054c8",
+        "0x1000054dc",
+        "0x1000054f8",
+        "0x10000551c",
+        "0x100005538",
+        "0x100005578",
+        "0x1000055a0"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100005ba4",
+      "tableAddress": "0x10000b9c0",
+      "jumpBase": "0x100005ba8",
+      "entrySize": 1,
+      "numEntries": 47,
+      "targets": [
+        "0x100005ba8",
+        "0x100005bc0",
+        "0x100005bd8",
+        "0x100005bf0",
+        "0x100005c08",
+        "0x100005c34",
+        "0x100005c50",
+        "0x100005c78"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100006340",
+      "tableAddress": "0x10000ba0c",
+      "jumpBase": "0x100006344",
+      "entrySize": 2,
+      "numEntries": 33,
+      "targets": [
+        "0x100006344",
+        "0x100006374",
+        "0x100006430",
+        "0x100006444",
+        "0x100006458",
+        "0x10000645c",
+        "0x100006774"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100007624",
+      "tableAddress": "0x10000bb02",
+      "jumpBase": "0x100007628",
+      "entrySize": 1,
+      "numEntries": 33,
+      "targets": [
+        "0x100007628",
+        "0x100007640",
+        "0x100007658",
+        "0x100007670",
+        "0x100007688",
+        "0x1000076a0",
+        "0x100007808"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100008688",
+      "tableAddress": "0x10000bad0",
+      "jumpBase": "0x10000868c",
+      "entrySize": 2,
+      "numEntries": 25,
+      "targets": [
+        "0x10000868c",
+        "0x1000086a4",
+        "0x1000086bc",
+        "0x1000086d4",
+        "0x10000a300"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

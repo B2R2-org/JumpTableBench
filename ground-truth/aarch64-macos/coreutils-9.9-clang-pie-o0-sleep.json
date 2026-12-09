@@ -1,0 +1,59 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "aarch64-macos/coreutils-9.9-clang-pie-o0-sleep",
+  "arch": "aarch64",
+  "compiler": "clang",
+  "optLevel": "O0",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x10000424c",
+      "tableAddress": "0x100009d14",
+      "jumpBase": "0x100004240",
+      "entrySize": 4,
+      "numEntries": 127,
+      "targets": [
+        "0x100004250",
+        "0x1000044b0",
+        "0x1000046d4",
+        "0x1000046e0",
+        "0x1000046ec",
+        "0x1000046f8",
+        "0x100004704",
+        "0x100004710",
+        "0x10000471c",
+        "0x100004728",
+        "0x1000047c0",
+        "0x1000047f8",
+        "0x10000480c",
+        "0x100004818",
+        "0x10000483c",
+        "0x10000495c",
+        "0x100004968"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100007c10",
+      "tableAddress": "0x100009f40",
+      "jumpBase": "0x100007c04",
+      "entrySize": 4,
+      "numEntries": 10,
+      "targets": [
+        "0x100007c14",
+        "0x100007c18",
+        "0x100007c3c",
+        "0x100007c6c",
+        "0x100007ca8",
+        "0x100007cf0",
+        "0x100007d44",
+        "0x100007da4",
+        "0x100007e10",
+        "0x100007e8c"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

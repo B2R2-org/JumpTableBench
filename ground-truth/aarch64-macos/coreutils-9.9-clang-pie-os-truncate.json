@@ -1,0 +1,103 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "aarch64-macos/coreutils-9.9-clang-pie-os-truncate",
+  "arch": "aarch64",
+  "compiler": "clang",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x100002d60",
+      "tableAddress": "0x100005f4c",
+      "jumpBase": "0x100002d64",
+      "entrySize": 1,
+      "numEntries": 11,
+      "targets": [
+        "0x100002d64",
+        "0x100002d90",
+        "0x100002df4",
+        "0x100002e0c",
+        "0x100002e10",
+        "0x100002e30",
+        "0x100002e34",
+        "0x100002e54",
+        "0x100002e60",
+        "0x100002ed8"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100003014",
+      "tableAddress": "0x100005f57",
+      "jumpBase": "0x100003018",
+      "entrySize": 1,
+      "numEntries": 127,
+      "targets": [
+        "0x100003018",
+        "0x1000030b4",
+        "0x1000030dc",
+        "0x1000030ec",
+        "0x1000030f0",
+        "0x100003104",
+        "0x100003114",
+        "0x10000311c",
+        "0x100003124",
+        "0x10000312c",
+        "0x100003130",
+        "0x100003140",
+        "0x100003164",
+        "0x10000317c",
+        "0x100003184",
+        "0x1000031f8",
+        "0x10000323c"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x10000436c",
+      "tableAddress": "0x10000600e",
+      "jumpBase": "0x100004370",
+      "entrySize": 1,
+      "numEntries": 10,
+      "targets": [
+        "0x100004370",
+        "0x100004384",
+        "0x1000043a0",
+        "0x1000043c4",
+        "0x1000043d8",
+        "0x1000043f4",
+        "0x100004418",
+        "0x100004434",
+        "0x100004474",
+        "0x10000449c"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100004cc0",
+      "tableAddress": "0x100006047",
+      "jumpBase": "0x100004cc4",
+      "entrySize": 1,
+      "numEntries": 25,
+      "targets": [
+        "0x100004cc4",
+        "0x100004d04",
+        "0x100004d50",
+        "0x100004db4",
+        "0x100004dc0",
+        "0x100004df4",
+        "0x100004e14",
+        "0x100004e48",
+        "0x100004e7c",
+        "0x100004eb0",
+        "0x100004ee4",
+        "0x100004f18"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

@@ -1,0 +1,93 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "x64-macos/coreutils-9.9-clang-pie-os-dircolors",
+  "arch": "x64",
+  "compiler": "clang",
+  "optLevel": "Os",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x100003982",
+      "tableAddress": "0x1000046e8",
+      "jumpBase": "0x1000046e8",
+      "entrySize": 4,
+      "numEntries": 11,
+      "targets": [
+        "0x100003985",
+        "0x1000039b7",
+        "0x100003a39",
+        "0x100003a61",
+        "0x100003a6a",
+        "0x100003a6c",
+        "0x100003a6f",
+        "0x100003a7e",
+        "0x100003adf",
+        "0x1000044f6"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100003c2c",
+      "tableAddress": "0x100004714",
+      "jumpBase": "0x100004714",
+      "entrySize": 4,
+      "numEntries": 127,
+      "targets": [
+        "0x100003c30",
+        "0x100003cd0",
+        "0x100003d05",
+        "0x100003d13",
+        "0x100003d16",
+        "0x100003d2d",
+        "0x100003d53",
+        "0x100003d5a",
+        "0x100003d5f",
+        "0x100003d66",
+        "0x100003d69",
+        "0x100003d7e",
+        "0x100003df7",
+        "0x100003e2d",
+        "0x100003e34",
+        "0x100003ed0",
+        "0x100003f13"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x1000053c6",
+      "tableAddress": "0x10000557c",
+      "jumpBase": "0x10000557c",
+      "entrySize": 4,
+      "numEntries": 10,
+      "targets": [
+        "0x1000053c9",
+        "0x1000053e9",
+        "0x100005415",
+        "0x10000544c",
+        "0x100005470",
+        "0x100005498",
+        "0x1000054c5",
+        "0x1000054e5",
+        "0x10000553a",
+        "0x10000556d"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100006812",
+      "tableAddress": "0x100006dc0",
+      "jumpBase": "0x100006dc0",
+      "entrySize": 4,
+      "numEntries": 95,
+      "targets": [
+        "0x100006815",
+        "0x100006cf3"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}

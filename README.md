@@ -8,9 +8,9 @@ reads a target out of a table in the binary. Recovering those tables is what
 decides whether a reconstructed CFG is complete, and getting it wrong is silent.
 This repository pins down the right answer for real binaries per
 architecture (x86, x64, 32-bit ARM, AArch64, MIPS, RISC-V, PowerPC, m68k,
-S390, SPARC, Alpha, PA-RISC and SH-4), ELF images for all of them and PE
-images as well for x86 and x64, so that a regression shows up as a failing
-check rather than as a quietly worse CFG.
+S390, SPARC, Alpha, PA-RISC and SH-4), ELF images for all of them, PE images
+as well for x86 and x64, and Mach-O images for x64 and AArch64, so that a
+regression shows up as a failing check rather than as a quietly worse CFG.
 
 ## What is here
 
@@ -18,7 +18,8 @@ Ground truth lives in git; binaries do not. The JSON is small, reviewable, and
 belongs in history. The binaries are large and change a few times a year, so
 they ship as one tarball per configuration attached to a release. A
 configuration is an architecture and a compiler, `<arch>-<compiler>` (e.g.,
-`x64-gcc`), and both `ground-truth/` and `binaries/` are split by it.
+`x64-gcc`), or an architecture and macOS, `<arch>-macos`, and both
+`ground-truth/` and `binaries/` are split by it.
 
 ```
 SHA256SUMS                        one line per binary; the integrity anchor
@@ -35,15 +36,16 @@ scripts/                          generate shasums, pack tarballs, find redundan
 Every case is a stripped binary. An ELF case is built both as a PIE and as a
 non-PIE, named `<project>-<version>-<compiler>-<pie|nopie>-<opt>-<program>`.
 A PE case is built once by MSVC, relocatable (`/DYNAMICBASE`) and without its
-PDB, named `<project>-<version>-msvc-<opt>-<program>`:
+PDB, named `<project>-<version>-msvc-<opt>-<program>`. A Mach-O case is built
+once by clang, as a PIE, and named as an ELF case is:
 
 | | |
 | -- | -- |
 | projects | GNU coreutils 9.9 and GNU binutils 2.45 |
 | compilers | gcc 16.2.0 and clang 23.0.0, and MSVC 19.44 for `x86` and `x64` |
 | architectures | `x86`, `x64`, ARMv7 as `armhf` (hard float) and `armel` (soft float), `aarch64`, big-endian MIPS32r2 (o32) and MIPS64r2 (n64) as `mips32` and `mips64`, RV32GC (ilp32d) and RV64GC (lp64d) as `riscv32` and `riscv64`, big-endian 32-bit PowerPC (SysV, hard float) and 64-bit PowerPC (ELFv1) as `ppc32` and `ppc64`, the Motorola 68020 as `m68k`, big-endian 31-bit S/390 and 64-bit z/Architecture as `s390` and `s390x`, 64-bit SPARC V9 as `sparcv9`, Alpha as `alpha`, big-endian 32-bit PA-RISC 1.1 as `hppa`, and little-endian SuperH SH-4 as `sh4` |
-| binaries | 684 (`x86`), 686 (`x64`), 397 each (`armhf`, `armel`), 548 (`aarch64`), 409 (`mips32`), 548 (`mips64`), 546 each (`riscv32`, `riscv64`), 548 each (`ppc32`, `ppc64`), 276 (`m68k`), 276 (`s390`), 548 (`s390x`), 276 (`sparcv9`), 276 (`alpha`), 274 (`hppa`) and 274 (`sh4`), of which 30, 30, 6, 24, 18, 24, 24, 24, 12, 12, 24, 12, 12, 12 and 12 are from binutils |
-| tables | 15,460 (`x86`), 13,352 (`x64`), 5,279 each (`armhf`, `armel`), 5,581 (`aarch64`), 9,287 (`mips32`), 10,280 (`mips64`), 8,964 (`riscv32`), 8,273 (`riscv64`), 4,948 (`ppc32`), 4,528 (`ppc64`), 4,736 (`m68k`), 5,835 (`s390`), 11,861 (`s390x`), 4,006 (`sparcv9`), 4,066 (`alpha`), 5,423 (`hppa`) and 5,454 (`sh4`) |
+| binaries | 684 (`x86`), 820 (`x64`), 397 each (`armhf`, `armel`), 816 (`aarch64`), 409 (`mips32`), 548 (`mips64`), 546 each (`riscv32`, `riscv64`), 548 each (`ppc32`, `ppc64`), 276 (`m68k`), 276 (`s390`), 548 (`s390x`), 276 (`sparcv9`), 276 (`alpha`), 274 (`hppa`) and 274 (`sh4`), of which 30, 34, 6, 32, 18, 24, 24, 24, 12, 12, 24, 12, 12, 12 and 12 are from binutils |
+| tables | 15,460 (`x86`), 15,589 (`x64`), 5,279 each (`armhf`, `armel`), 8,389 (`aarch64`), 9,287 (`mips32`), 10,280 (`mips64`), 8,964 (`riscv32`), 8,273 (`riscv64`), 4,948 (`ppc32`), 4,528 (`ppc64`), 4,736 (`m68k`), 5,835 (`s390`), 11,861 (`s390x`), 4,006 (`sparcv9`), 4,066 (`alpha`), 5,423 (`hppa`) and 5,454 (`sh4`) |
 
 - We exclude 37 coreutils programs (e.g., ls, vdir, test, true, yes) whose jump tables are already covered by another included program, to avoid redundant evaluation. Two tables count as the same when their kind, entry size, entry count, and targets relative to the indirect branch all match; `scripts/find-redundant.py` lists any case that adds no distinct table.
 - We keep three binutils programs: `as-new`, `objdump` and `readelf`. The other seven link the same libbfd, so they add only about 10% of the distinct binutils tables but would take over 60% of the binutils scoring time.
@@ -96,6 +98,21 @@ already pass.
 - We leave out `-O1` and `-O3` because they mostly repeat `-O2`: 73-75% (gcc) and 88-95% (clang) of their tables have an `-O2` counterpart. gcc builds no jump table at `-O0`, and its `-Oz` binaries are byte for byte its `-Os` ones.
 - clang at `-O0` and `-Oz` is not in yet. Both would add new tables: none of the `-O0` tables and only 41% of the `-Oz` ones have an `-Os` counterpart. But B2R2 still gets some of them wrong: it invents targets in the non-PIE `as-new` and `objdump` at `-O0`, and misses or invents some in `as-new`, `objdump` and the non-PIE `expr` at `-Oz`.
 - clang builds no `stdbuf`.
+
+### macOS
+
+`x64` and `aarch64` also take clang Mach-O images for macOS 14, linked by
+ld64.lld 23.0 against the macOS 26.5 SDK, as `x64-macos` at `-O2` and `-Os`
+and `aarch64-macos` at `-O0`, `-O2`, `-Os` and `-Oz`: 134 and 268 binaries,
+4 and 8 of them from binutils, with 2,237 and 2,808 tables. `strip` keeps
+their function starts (`LC_FUNCTION_STARTS`). B2R2 already gets every jump
+table right at every optimization level of both, so we leave levels out only
+to keep the scoring time short:
+
+- We leave out `-O1` and `-O3` because they mostly repeat `-O2`: 89-96% of their tables have an `-O2` counterpart.
+- We leave out `-O0` and `-Oz` for `x64`: 62% of the `-O0` tables and 99% of the `-Oz` ones have an `-O2` or an `-Os` counterpart, respectively.
+- `aarch64` keeps them because both build tables that `-O2` and `-Os` do not. Every `-O0` table has 4-byte entries where `-O2` and `-Os` pack theirs into 1 or 2 bytes, so none of them has a counterpart. `-Oz` builds twice as many tables as `-Os`, down to 4 entries where every other level starts at 10, and only 43% of them have an `-Os` counterpart.
+- The macOS builds have no `as-new` and no `df`, so the program list is the shared one without those two. As on ELF, the coreutils programs it leaves out hold no table that a program in it lacks. clang builds `stdbuf` for macOS.
 
 ### MIPS
 

@@ -1,0 +1,97 @@
+{
+  "$schema": "../../schema/jumptable.schema.json",
+  "id": "aarch64-macos/coreutils-9.9-clang-pie-oz-cat",
+  "arch": "aarch64",
+  "compiler": "clang",
+  "optLevel": "Oz",
+  "imageBase": "0x0",
+  "jumpTables": [
+    {
+      "insAddr": "0x100000968",
+      "tableAddress": "0x100004fc4",
+      "jumpBase": "0x10000090c",
+      "entrySize": 2,
+      "numEntries": 9,
+      "targets": [
+        "0x10000090c",
+        "0x10000096c",
+        "0x100000978",
+        "0x10000097c",
+        "0x1000009a8",
+        "0x1000012cc"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100003184",
+      "tableAddress": "0x100004fd8",
+      "jumpBase": "0x100003188",
+      "entrySize": 1,
+      "numEntries": 11,
+      "targets": [
+        "0x100003188",
+        "0x1000031b8",
+        "0x100003218",
+        "0x100003230",
+        "0x100003234",
+        "0x100003254",
+        "0x100003258",
+        "0x100003278",
+        "0x100003284",
+        "0x1000032fc"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100003430",
+      "tableAddress": "0x100004fe3",
+      "jumpBase": "0x100003434",
+      "entrySize": 1,
+      "numEntries": 127,
+      "targets": [
+        "0x100003434",
+        "0x1000034d0",
+        "0x1000034fc",
+        "0x10000350c",
+        "0x100003510",
+        "0x100003524",
+        "0x100003534",
+        "0x10000353c",
+        "0x100003544",
+        "0x10000354c",
+        "0x100003550",
+        "0x100003560",
+        "0x100003584",
+        "0x10000359c",
+        "0x1000035a4",
+        "0x100003618",
+        "0x100003684"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    },
+    {
+      "insAddr": "0x100004700",
+      "tableAddress": "0x10000509a",
+      "jumpBase": "0x100004704",
+      "entrySize": 1,
+      "numEntries": 10,
+      "targets": [
+        "0x100004704",
+        "0x100004718",
+        "0x100004734",
+        "0x100004744",
+        "0x100004758",
+        "0x100004774",
+        "0x100004798",
+        "0x1000047b4",
+        "0x1000047e0",
+        "0x100004804"
+      ],
+      "kind": "switch",
+      "confidence": "exact"
+    }
+  ]
+}
